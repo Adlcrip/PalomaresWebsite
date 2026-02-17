@@ -1,0 +1,279 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    color: white;
+        height: 100%;
+    overflow-y: auto; 
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.header {
+    padding: 60px;
+    text-align: center;
+       background: 
+        linear-gradient(rgba(0, 0, 0, 0.1), rgba(0,0,0,0.9)),
+        url("header.jpg");
+   background-size: cover;
+   background-repeat: no-repeat;
+background-position: center 43%;
+
+    text-shadow: 
+        0 0 10px #00f7ff,
+        0 0 20px #00f7ff,
+        0 0 40px #00f7ff;
+   
+}
+
+.topnav {
+  overflow: hidden;
+    background: rgba(0, 0, 0, 0.9);
+    padding: 15px 30px;
+    border-bottom: 2px solid #00f7ff;
+   
+}
+
+/* Style the links inside the navigation bar */
+.topnav a {
+  float: none;
+  color: #f2f2f2;
+  text-align: center;
+  font-weight: bold;
+  padding: 14px 16px;
+  text-decoration: none;
+  transition: 0.3s;
+  font-size: 17px;
+}
+
+/* Change the color of links on hover */
+.topnav a:hover {
+    color: #00f7ff;
+    text-shadow: 0 0 10px #00f7ff,
+                 0 0 20px #00f7ff,
+                 0 0 40px #00f7ff;
+}
+
+/* Add a color to the active/current link */
+.topnav a.active {
+  color: white;
+}
+
+
+.about-me {
+       width: 100%;              /* take full available width */
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: 10px 0 15px 10px;
+    padding: 30px;
+    border: 2px solid #00f7ff;  /* glowing-blue border */
+    border-radius: 15px;
+    background: rgba(0, 0, 0, 0.6); /* semi-transparent background */
+    box-shadow: 0 0 20px #00f7ff;   /* glow effect */
+    text-align: left;
+}
+
+
+/* Flex container: image left, text right */
+.about-content {
+    display: flex;             /* side by side */
+    align-items: center;       /* vertically aligned */
+    gap: 20px;                 /* space between image and text */
+    flex-wrap: wrap;           /* stacks on smaller screens */
+}
+
+.about-content .text {
+    flex: 1;                   /* text takes remaining space */
+}
+
+.about-me h2 {
+    margin-bottom: 10px;
+    text-shadow: 
+        0 0 5px #00f7ff,
+        0 0 10px #00f7ff,
+        0 0 20px #00f7ff;
+        margin-left: 30px;
+}
+
+.about-me p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #fff;
+    margin-left: 30px;
+}
+
+.about-image img {
+    max-width: 250px;           /* control image size */
+    border-radius: 15px;
+    box-shadow: 0 0 20px #00f7ff;
+     transition: transform 0.3s ease, box-shadow 0.3s ease; /* smooth hover effect */
+    cursor: pointer; 
+      order: -1;
+}
+
+.about-image img:hover {
+            transform: scale(1.1);        /* image grows 10% */
+    box-shadow: 0 0 35px #00f7ff; /* stronger glow */
+
+}
+
+.work{
+       width: 100%;              /* take full available width */
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: 0 0 0 10px;
+    padding: 30px;
+    border: 2px solid #00f7ff;  /* glowing-blue border */
+    border-radius: 15px;
+    background: rgba(0, 0, 0, 0.6); /* semi-transparent background */
+    box-shadow: 0 0 20px #00f7ff;   /* glow effect */
+    text-align: left;
+}
+
+.work-content{
+    display: flex;
+    justify-content: center;   /* centers images horizontally */
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;                 /* better spacing */
+    margin-top: 15px;
+}
+
+.work-image img{
+    max-width: 250px;           /* control image size */
+    border-radius: 15px;
+    box-shadow: 0 0 20px #00f7ff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* smooth hover effect */
+    cursor: pointer;  
+}
+
+.work-image img:hover {
+    transform: scale(1.1);        /* image grows 10% */
+    box-shadow: 0 0 35px #00f7ff; /* stronger glow */
+}
+
+.content-wrapper {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 10px;
+}
+
+.left-side {
+    flex: 0 0 820px;   /* keeps original desktop width */
+    max-width: 100%;
+}
+
+.main{
+    flex: 1; /* take all remaining space */
+    border: 2px solid #00f7ff;
+    border-radius: 15px;
+    background: rgba(0, 0, 0, 0.6);
+    box-shadow: 0 0 20px #00f7ff;
+    padding: 30px;
+    margin-top: 10px;
+    margin-right: 10px;
+   
+}
+
+.main h2{
+    margin: 0 0 0 0;
+        text-shadow: 
+        0 0 5px #00f7ff,
+        0 0 10px #00f7ff,
+        0 0 20px #00f7ff;
+        margin-left: 5px;
+}
+.main h4{
+    margin: 0 0 0 0;
+        text-shadow: 
+        0 0 5px #00f7ff,
+        0 0 10px #00f7ff,
+        0 0 20px #00f7ff;
+        margin-left: 5px;
+}
+.main-image {
+    display: flex;
+    justify-content: center;   /* centers images horizontally */
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;                 /* better spacing */
+    margin-top: 15px;
+}
+
+.main-image img{
+        max-width: 250px;           /* control image size */
+    border-radius: 15px;
+    box-shadow: 0 0 20px #00f7ff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* smooth hover effect */
+    cursor: pointer;  
+    margin-top: 15px;
+    
+}
+
+.main-image img:hover{
+        transform: scale(1.1);        /* image grows 10% */
+    box-shadow: 0 0 35px #00f7ff; /* stronger glow */
+}
+.main p{
+        font-size: 18px;
+    line-height: 1.6;
+    color: #fff;
+    margin-left: 30px;
+}
+
+
+
+.footer{
+    padding: 50px;
+    text-align: center;
+       background: 
+        linear-gradient(rgba(0, 0, 0, 0.8), rgba(0,0,0,0.9)),
+        url("header.jpg");
+   background-size: cover;
+   background-repeat: no-repeat;
+background-position: center 43%;
+
+    text-shadow: 
+        0 0 10px #00f7ff,
+        0 0 20px #00f7ff,
+        0 0 40px #00f7ff;
+   
+}
+
+@media (max-width: 1100px) {
+
+    .content-wrapper {
+        flex-direction: column;
+    }
+
+    .left-side,
+    .main {
+        flex: 1 1 100%;
+        width: 100%;
+    }
+
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-image img {
+        order: 0;
+    }
+
+    .work-content {
+        justify-content: center;
+        gap: 30px;
+    }
+
+    .main-image {
+        justify-content: center;
+        gap: 30px;
+    }
+}
+
+
